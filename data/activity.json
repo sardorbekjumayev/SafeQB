@@ -1,0 +1,20 @@
+[
+  {
+    "id": "9af575ae-8adf-4374-b659-35942d2dffbf",
+    "timestamp": "2026-04-25T13:13:06.473Z",
+    "message": "telemetry: SQL Injection traffic received from 91.240.118.172",
+    "severity": "Low"
+  },
+  {
+    "id": "e8bfd516-6f45-4a64-a92f-7709be985319",
+    "timestamp": "2026-04-25T13:13:21.252Z",
+    "message": "telemetry: Data Exfiltration traffic received from 178.128.42.19",
+    "severity": "Severe"
+  },
+  {
+    "id": "fa77ce8c-7120-455d-a351-20d53500e0d2",
+    "timestamp": "2026-04-25T13:14:49.653Z",
+    "message": "firewall: IP 178.128.42.19 blocked successfully",
+    "severity": "Severe"
+  }
+]

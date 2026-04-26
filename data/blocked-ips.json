@@ -1,0 +1,9 @@
+[
+  {
+    "ip": "178.128.42.19",
+    "blockedAt": "2026-04-25T13:14:49.647Z",
+    "reason": "Data Exfiltration containment",
+    "attackType": "Data Exfiltration",
+    "severity": "Severe"
+  }
+]
